@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Alzena ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#f8cdda,#eeb9d0,#d6bde8);
+    overflow-x:hidden;
+}
+
+/* SECTION 1 */
+.section1{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+.box{
+    background:white;
+    padding:50px 40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    z-index:2;
+}
+
+h1{
+    color:#c24994;
+    font-size:2.5rem;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 40px;
+    background:#c24994;
+    color:white;
+    border:none;
+    border-radius:30px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#a53d7f;
+    transform:scale(1.05);
+}
+
+/* NAILONG JATUH */
+.nailong{
+    position:absolute;
+    top:-60px;
+    width:40px;
+    animation:jatuh linear infinite;
+    opacity:0.9;
+}
+
+@keyframes jatuh{
+    0%{transform:translateY(0) rotate(0deg);}
+    100%{transform:translateY(110vh) rotate(360deg);}
+}
+
+/* SECTION 2 */
+.section2{
+    padding:80px 20px;
+    display:none;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:rgba(255,255,255,0.95);
+    border-radius:20px;
+    padding:40px 30px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+.judul{
+    font-size:3rem;
+    color:#c24994;
+    margin-bottom:10px;
+}
+
+.sub{
+    font-size:1.3rem;
+    color:#8a4a8f;
+    margin-bottom:30px;
+}
+
+.kolase{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.kolase img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.kolase img:hover{
+    transform:scale(1.05);
+}
+
+.ucapan{
+    background:rgba(248,205,218,0.3);
+    padding:25px;
+    border-radius:15px;
+    line-height:1.8;
+    color:#555;
+}
+
+@media(max-width:768px){
+    .judul{font-size:2.2rem;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAILONG -->
+<img src="https://i.pinimg.com/1200x/f0/a2/8a/f0a28aaa06eb888a7172d2016f812b34.jpg" class="nailong" style="left:5%;animation-duration:12s;">
+<img src="https://i.pinimg.com/1200x/f0/a2/8a/f0a28aaa06eb888a7172d2016f812b34.jpg" class="nailong" style="left:25%;animation-duration:10s;">
+<img src="https://i.pinimg.com/1200x/f0/a2/8a/f0a28aaa06eb888a7172d2016f812b34.jpg" class="nailong" style="left:45%;animation-duration:14s;">
+<img src="https://i.pinimg.com/1200x/f0/a2/8a/f0a28aaa06eb888a7172d2016f812b34.jpg" class="nailong" style="left:65%;animation-duration:11s;">
+<img src="https://i.pinimg.com/1200x/f0/a2/8a/f0a28aaa06eb888a7172d2016f812b34.jpg" class="nailong" style="left:85%;animation-duration:15s;">
+
+<!-- SECTION 1 -->
+<div class="section1">
+    <div class="box">
+        <h1>HALO ALZENA ✨</h1>
+        <p>Ada hadiah web yang aku buat sendiri lohh untuk ulang tahun yang kek 13 klik tombol di bawah ini yaa buat liat hadiah yang lainn </p>
+        <button onclick="bukaHadiah()">PENCET AKU!</button>
+    </div>
+</div>
+
+<!-- SECTION 2 -->
+<div class="section2" id="hadiah">
+    <div class="container">
+        <h1 class="judul">Happy Birthday</h1>
+        <p class="sub">ALZENA </p>
+
+        <div class="kolase">
+            <img src="https://i.pinimg.com/1200x/f0/a2/8a/f0a28aaa06eb888a7172d2016f812b34.jpg">
+            <img src="https://i.pinimg.com/1200x/f0/a2/8a/f0a28aaa06eb888a7172d2016f812b34.jpg">
+            <img src="https://i.pinimg.com/1200x/f0/a2/8a/f0a28aaa06eb888a7172d2016f812b34.jpg">
+            <img src="https://i.pinimg.com/1200x/f0/a2/8a/f0a28aaa06eb888a7172d2016f812b34.jpg">
+        </div>
+
+        <div class="ucapan">
+            Selamat ulang tahun yaa Makasih ya telah datang ke dalam hidupku. Sejak ada dirimu, setiap hari jadi lebih berwarna, setiap masalah jadi terasa lebih ringan, dan hidupku benar-benar berubah menjadi lebih baik dari sebelumn.
+
+            <br><br>
+            <strong>[23 FEBRUARI 2013]</strong>
+        </div>
+    </div>
+</div>
+
+<script>
+function bukaHadiah(){
+    document.querySelector(".section1").style.display="none";
+    document.querySelector(".section2").style.display="block";
+    window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
